@@ -699,7 +699,7 @@ August 25, 2025, 6:16 PM - Nick Sullivan, Unity Shelby - n8n Architecture, Self-
 
 #### Integration Approach Decision
 
-- **Start simple:** Siri shortcut creates Motion task assigned to "AI Chief of Staff"
+- **Start simple:** Siri shortcut creates Motion task assigned to "Cora (AI Team Lead)"
 - **Separate process monitors** tasks assigned to AI agents and triggers workflows
 - **All energy focused on** agent capability rather than intake complexity
 - **Visibility requirement:** See all work being done in one centralized location
@@ -717,7 +717,7 @@ August 25, 2025, 6:16 PM - Nick Sullivan, Unity Shelby - n8n Architecture, Self-
 
 #### Current Approach Pivot
 
-- **Previous approach:** Build workflows first, then connect to Chief of Staff
+- **Previous approach:** Build workflows first, then connect to AI Team Lead
 - **New approach:** Task Manager first, then workflow execution from there
 - **Rationale:** Centralized visibility and reliability over complex intake
 
@@ -823,7 +823,7 @@ _This conversation established the task management-first architecture approach a
 
 ### **Integration Approach Decision**
 
-- **Start simple:** Siri shortcut creates Motion task assigned to "AI Chief of Staff"
+- **Start simple:** Siri shortcut creates Motion task assigned to "Cora (AI Team Lead)"
 - **Separate process monitors** tasks assigned to AI agents and triggers workflows
 - **All energy focused on** agent capability rather than intake complexity
 - **Visibility requirement:** See all work being done in one centralized location
@@ -841,7 +841,7 @@ _This conversation established the task management-first architecture approach a
 
 ### **Current Approach Pivot**
 
-- **Previous approach:** Build workflows first, then connect to Chief of Staff
+- **Previous approach:** Build workflows first, then connect to AI Team Lead
 - **New approach:** Task Manager first, then workflow execution from there
 - **Rationale:** Centralized visibility and reliability over complex intake
 
@@ -989,7 +989,7 @@ _This conversation established the task management-first architecture approach a
 
 ### **Service Positioning**
 
-- **Target Market:** "Luxury Chief of Staff" for domestic life management
+- **Target Market:** "Luxury AI Team Lead" for domestic life management
 - **Value Proposition:** "$70,000/year house manager" capabilities at AI pricing
 - **Scope:** Health checkups, travel logistics, auto-scheduling (oil changes, cleaning, etc.)
 - **Market Expansion:** Wealthy → busy moms as next tier
@@ -1122,7 +1122,7 @@ _This pre-audit conversation established the collaborative framework and territo
 
 - **Simplicity Requirement:** "As executive, my interfaces are email, calendar, and one app at most"
 - **Messaging Platform Preference:** Voice memo on WhatsApp/Telegram/Slack rather than complex dashboards
-- **Chief of Staff Model:** "Every CEO should have a chief of staff" - AI fills this role
+- **AI Team Lead Model:** "Every CEO should have an AI Team Lead (like Cora)" - AI fills this role
 
 ### **Automation Tolerance**
 
@@ -1261,7 +1261,7 @@ Nick outlined his "100x Life" concept rooted in family office operations model. 
 - Voice recording and transcription capabilities discussed (Otter integration)
 - Wearable device interest expressed (Plaud mentioned)
 - Integration with existing assistant workflows required
-  **Business Model Implications:** Unity positioned this as career acceleration opportunity, with family office chief of staff roles representing highest-paid EA positions globally. The project serves as prototype for broader UnityOS vision targeting wellness centers and family office operations.
+  **Business Model Implications:** Unity positioned this as career acceleration opportunity, with family office AI Team Lead roles representing highest-value automation positions globally. The project serves as prototype for broader UnityOS vision targeting wellness centers and family office operations.
   **Strategic Positioning:** Nick framed this as "eating my own dog food" - essential for credibility when speaking about AI transformation to communities. The implemented system becomes demonstration material for presentations to 100+ person audiences.
   **Key Relationship Insights:** The conversation revealed Nick's recognition that he wasn't prioritizing Unity's work as a free customer, leading to the budget commitment for proper client treatment and faster progress.
   _This foundational conversation established the comprehensive vision, budget commitment, and collaborative framework that shaped all subsequent technical architecture discussions._

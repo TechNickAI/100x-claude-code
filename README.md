@@ -1,23 +1,23 @@
-# 100x Chief of Staff - Claude Code Edition
+# 100x Your Life with an AI Team
 
 <img alt="100x Logo" src="./logo.png" style="width:25%" align="right"/>
 
-**An AI chief of staff built on Claude Code that learns from your conversations and evolves its own playbook.**
+**Build Cora, your AI Team Lead - a system that learns from conversations and evolves its own playbook.**
 
 Processes your meeting transcripts, maintains context in Notion, creates tasks automatically, and spawns specialized sub-agents for complex work.
 
 ---
 
-## What This Does
+## What Cora Does
 
-Claude Code orchestrates everything—reading conversations, updating knowledge, and executing tasks. Notion stores the persistent playbook with your preferences, patterns, and rules. Sub-agents handle specific jobs like research or meeting prep, then disappear.
+As your AI Team Lead, Cora orchestrates your AI workforce—reading conversations, updating knowledge, and delegating tasks to specialized sub-agents. Notion stores her persistent playbook with your preferences, patterns, and rules. Her sub-agents handle specific jobs like research or meeting prep, then disappear.
 
 ```mermaid
 graph LR
-    A[You Speak] --> B[Claude Code Listens]
+    A[You Speak] --> B[Cora Listens]
     B --> C[Updates Playbook]
-    C --> D[Spawns Sub-Agents]
-    D --> E[Executes Tasks]
+    C --> D[Manages AI Team]
+    D --> E[Team Executes]
     E --> F[Learns & Improves]
     F --> B
 
@@ -44,8 +44,8 @@ graph TB
         F[Your Files]
     end
 
-    subgraph "Claude Code Runtime"
-        CC[Master Orchestrator]
+    subgraph "Cora's AI Team"
+        CC[Cora - AI Team Lead]
         S1[Research Agent]
         S2[Task Manager]
         S3[Meeting Prep]
@@ -73,12 +73,17 @@ graph TB
 
 Each sub-agent is a fresh Claude Code process with a focused purpose, scoped access to only the tools it needs, and a clean lifecycle: created → executes → returns → destroyed.
 
-Example:
+Example voice command:
+```
+"Cora, find dinner reservations for 4 people tomorrow"
+```
+
+Behind the scenes:
 ```bash
-# Master orchestrator spawns a specialized sub-agent
-claude-code --system-prompt "Extract dinner preferences from conversations" \
+# Cora spawns a specialized sub-agent
+claude-code --system-prompt "Extract dinner preferences and find restaurants" \
             --context-files limitless-transcripts.json \
-            --return-structured-output
+            --tools opentable,maps
 ```
 
 ## Example Behaviors
@@ -104,8 +109,8 @@ graph LR
 ```
 
 1. **1x**: Get organized - Clean knowledge base in Notion
-2. **10x**: Deploy Claude Code - Your chief of staff handles execution
-3. **100x**: Pure creativity - You focus on vision while AI handles operations
+2. **10x**: Deploy Cora - Your AI Team Lead manages execution
+3. **100x**: Pure creativity - You focus on vision while your AI team handles operations
 
 [Read the full 100x Framework →](context/100x-framework.md)
 
